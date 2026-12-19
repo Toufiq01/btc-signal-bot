@@ -30,7 +30,7 @@ SIG_LEN   = 10
 
 RR_RATIO  = 1.5
 
-exchange = ccxt.binance({'enableRateLimit': True})
+exchange = ccxt.kucoin({'enableRateLimit': True})
 
 def send_telegram(message: str):
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
