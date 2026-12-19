@@ -1,4 +1,3 @@
-cat << 'EOF' > bot.py
 import os
 import ccxt
 import pandas as pd
@@ -202,4 +201,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-EOF
